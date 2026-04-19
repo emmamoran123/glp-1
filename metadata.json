@@ -1,0 +1,11 @@
+{
+  "name": "GLP-1 Wellness AI",
+  "description": "A high-resolution metabolic companion for GLP-1 users. Integrates CGM, Oura, and AI visual nutrition to help maximize metabolic health and manage the journey.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Vision",
+    "Health Monitoring"
+  ]
+}
